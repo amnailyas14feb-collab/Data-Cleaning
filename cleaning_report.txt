@@ -1,0 +1,18 @@
+
+DATA CLEANING REPORT
+
+Original Rows: 500
+Original Columns: 50
+
+Final Rows: 500
+Final Columns: 50
+
+Missing Values Before Cleaning: 4991
+Missing Values After Cleaning: 0
+
+Duplicates Removed: 0
+
+Columns After Standardization:
+customer_id, account_id, account_type, account_open_date, account_status, gender, age, state, pincode, customer_segment, employment_status, employer_name, annual_income_inr, account_balance_inr, num_products_held, kyc_status, nominee_added, mobile_banking_enabled, net_banking_enabled, credit_card_linked, demat_account, branch_name, relationship_manager_id, last_login_days_ago, is_dormant, churn_flag, fraud_flag, loan_type, loan_amount_inr, loan_tenure_months, outstanding_principal_inr, emi_amount_inr, days_past_due, is_npa, penalty_amount_inr, credit_score, credit_bureau, risk_rating, savings_interest_rate_pct, fd_interest_rate_pct, overdraft_limit_inr, monthly_interest_income_inr, monthly_service_charges_inr, num_transactions_last_month, avg_transaction_value_inr, last_transaction_date, last_transaction_type, last_transaction_channel, last_transaction_amount_inr, transaction_currency
+
+Cleaning Completed Successfully.
